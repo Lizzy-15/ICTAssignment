@@ -1,4 +1,4 @@
-# Sec2ICTAssignment-2021
+# ICTAssignment
 40% ICT Assignment in Secondary 2 (2021)
 
 Topic chosen: My Hero Academia (Anime) Website
